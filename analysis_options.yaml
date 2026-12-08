@@ -1,0 +1,25 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - linux/**
+  # Flutter 3.50 marks package:flutter/material.dart as deprecated in favour of
+  # package:material_ui/material_ui.dart. The latter is not available yet and
+  # media_kit/provider still use material.dart, so this transitional notice is
+  # ignored.
+  errors:
+    deprecated_member_use: ignore
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    unawaited_futures: true
+    avoid_print: true
+    always_declare_return_types: true
+    directives_ordering: true

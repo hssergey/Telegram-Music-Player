@@ -1,0 +1,33 @@
+name: telegram_music_player
+description: "TG Music — a Flutter music player that uses Telegram chats and channels as its library."
+publish_to: "none"
+version: 1.1.1+3
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Telegram (TDLib) native bindings
+  ffi: ^2.2.0
+
+  # Audio playback (libmpv based; works on Linux and Android)
+  media_kit: ^1.2.6
+  media_kit_libs_audio: ^1.0.7
+
+  # App directories (Linux + Android)
+  path_provider: ^2.1.6
+  path: ^1.9.1
+
+  provider: ^6.1.5+1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
